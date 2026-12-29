@@ -16,7 +16,7 @@ jobs:
   dispatch:
     permissions:
       issues: write
-      pull-requests: read
+      pull-requests: write
     if: >
       github.event.issue.pull_request &&
       contains(github.event.comment.body, '/trl-ci')
