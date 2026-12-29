@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ciag-poc-placeholder"
+version = "0.0.1"
+description = "Minimal placeholder package so the metadata workflow install step resolves quickly."
+requires-python = ">=3.9"
+
+[project.optional-dependencies]
+torch = []
